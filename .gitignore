@@ -4,7 +4,9 @@
 /Tổng hợp sơ đồ nghiệp vụ/
 /tổng hợp sau hoạt động của team/
 /Web2_Slides_VN/
+/video demo/
 *.pdf
+*.docx
 
 # Dependency directories
 **/node_modules/
