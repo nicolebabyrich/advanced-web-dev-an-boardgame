@@ -1,5 +1,6 @@
 # Advanced Business Website Development — ẨN Board Game Full-Stack E-Commerce Platform
 
+**Live Demo:** https://an-boardgame.vercel.app/  
 **Course:** Advanced Business Website Development (`261BIE503103` — Group 04 · Grade **8.6/10 A**) · University of Economics and Law (VNU-HCM)  
 **Project:** Full-stack E-Commerce & Interactive Product Platform for *"ẨN: Mật Án Lệ Chi Viên"* (Vietnamese Historical Detective Board Game) built with **Angular 18**, **Node.js / Express**, **MongoDB**, and **Vercel**.
 
